@@ -17,7 +17,7 @@ class MyApp extends StatelessWidget {
           alignment: Alignment.topLeft,
 
           child: Container(
-            height: 300,
+            height: 600,
             width: 300,
             margin: const EdgeInsets.only(top: 30, left: 20),
             decoration: BoxDecoration(
@@ -30,7 +30,7 @@ class MyApp extends StatelessWidget {
               alignment: Alignment.topCenter,
                child: Container(
               height: 150,
-              width: 200,
+              width: 300,
               decoration: BoxDecoration(
                    color: const Color.fromARGB(255, 131, 151, 161),
                 border: Border.all(
@@ -39,7 +39,7 @@ class MyApp extends StatelessWidget {
                 ),
                 borderRadius: BorderRadius.circular(30),
               ),
-            child: Column(
+            child: Row(
               mainAxisAlignment: MainAxisAlignment.start,
               children: [
                 Icon(
@@ -55,7 +55,7 @@ class MyApp extends StatelessWidget {
                     fontSize: 30,
                   ),
                 ),
-                Divider(
+                VerticalDivider(
                   color: Colors.white,
                   thickness: 2,
                 ),
@@ -64,6 +64,9 @@ class MyApp extends StatelessWidget {
             ), // closes Column
             ),
             )
+
+            
+            
            
           ), // closes Container
         ), // closes Align
