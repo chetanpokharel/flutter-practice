@@ -9,7 +9,7 @@ class LoginRepository {
 
     // For demonstration purposes, we will return a hardcoded user
     if (username == 'admin' && password == 'password') {
-      final serverReply = {'user_id': 1, 'user_name': 'Admin User'};
+      final serverReply = {'user_id': 1, 'user_name': 'Chetan'};
       return UserModel.fromJson(serverReply);
      
     } else {

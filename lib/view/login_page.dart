@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import '../viewmodel/login_viewmodel.dart';
+import 'home_page.dart';
 
 class LoginPage extends StatelessWidget {
   const LoginPage({super.key});
@@ -101,8 +102,15 @@ class LoginPage extends StatelessWidget {
 
     if (!context.mounted) return;
 
-    if (success) {
-      _showMessage(context, 'Welcome, ${login.user?.name}');
+   // if (success) {
+      //_showMessage(context, 'Welcome, ${login.user?.name}');
+   // } else {
+      
+       if (success) {
+      Navigator.pushReplacement(
+        context,
+        MaterialPageRoute(builder: (_) => HomePage(user: login.user!)),
+      );
     } else {
       _showMessage(context, login.errorMessage ?? 'Something went wrong');
     }
